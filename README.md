@@ -76,9 +76,13 @@ Bots, web applications, APIs, desktop utilities, integrations and Linux configur
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Dullard888&theme=dark&hide_border=true&background=0D1117&ring=FF4000&fire=FF4000&currStreakLabel=FF4000)](https://github.com/Dullard888)
+![GitHub contribution statistics](assets/activity/summary.svg)
 
-[View contribution activity / График активности](https://github.com/Dullard888)
+![GitHub contribution activity — last 31 days](assets/activity/graph.svg)
+
+![GitHub contribution snake](assets/activity/snake.svg)
+
+<sub>GitHub API · Daily updates / Обновление ежедневно · UTC</sub>
 
 </div>
 
